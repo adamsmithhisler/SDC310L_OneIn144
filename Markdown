@@ -1,0 +1,35 @@
+# One-in-144 Online Store
+
+## Developer Information
+
+- Developer: Adam Smithhisler
+- Course: SDC310L
+- Project: One-in-144 Online Store
+
+## Project Overview
+
+One-in-144 is an online storefront specializing in Gundam model kits.
+The application will allow customers to browse products, manage their
+shopping cart, and complete a simulated checkout process.
+
+## Planned Features
+
+- Product catalog with a minimum of five products
+- MySQL database integration
+- Shopping cart with adjustable product quantities
+- Automatic calculation of sales tax and shipping costs
+- Checkout functionality
+- Model-View-Controller (MVC) architecture
+
+## Development Schedule
+
+- Week 1: Project planning and repository setup
+- Week 2: Database and application framework
+- Week 3: PHP and database integration
+- Week 4: MVC architecture implementation
+- Week 5: Final development, testing, and documentation
+
+## Development Status
+
+Project planning is currently underway. Application development
+will begin in Week 2.
