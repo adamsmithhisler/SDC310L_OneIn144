@@ -1,0 +1,17 @@
+# Local environment and credentials
+.env
+config.local.php
+
+# PHP dependencies
+/vendor/
+
+# IDE configuration
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# Operating system files
+.DS_Store
+Thumbs.db
